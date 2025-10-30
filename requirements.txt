@@ -1,0 +1,16 @@
+opencv-python
+numpy
+pillow
+tqdm
+python-dotenv
+torch
+sentence-transformers
+pinecone-client
+python-dotenv
+langchain
+langchain-community
+llama-cpp-python
+jinja2
+ultralytics
+requests
+
